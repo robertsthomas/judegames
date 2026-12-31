@@ -22,8 +22,8 @@ body::before {
   mask-image: radial-gradient(ellipse, black 10%, transparent 74%);
 }
 header, main { position: relative; justify-self: center; }
-header, strong, a, button, form { display: flex; align-items: center; }
-header, form { justify-content: space-between; }
+header, strong, a { display: flex; align-items: center; }
+header { justify-content: space-between; }
 header {
   width: min(100%, 650px);
   border: 1px solid #d1ffff2b;
@@ -32,18 +32,15 @@ header {
   padding: 8px 9px 8px 18px;
 }
 strong { gap: 10px; letter-spacing: -.035em; font-size: 18px; }
-a, button {
+a {
   gap: 8px;
   border-radius: 8px;
-  border: 0;
   text-decoration: none;
-  font-family: inherit;
   font-weight: 600;
   font-size: 15px;
-  cursor: pointer;
 }
-a, form button { background: #ffffff12; color: inherit; padding: 0 14px; height: 40px; }
-a:hover, form button:hover { background: #ffffff24; }
+header a { background: #ffffff12; color: inherit; padding: 0 14px; height: 40px; }
+header a:hover { background: #ffffff24; }
 :focus-visible { outline: 3px solid #90ffe8; outline-offset: 4px; }
 main { align-self: center; text-align: center; padding: 40px 0 96px; }
 .avatar {
@@ -60,28 +57,23 @@ h1 {
 }
 p { color: #c4dcdc; margin: 0; }
 main p { max-width: 26em; margin: auto; font-size: clamp(1rem, 2vw, 1.125rem); text-wrap: balance; }
-main button {
+main a {
+  width: fit-content;
   margin: 32px auto 0;
   padding: 0 20px;
   min-height: 48px;
   color: #052525;
   background: #f3fffe;
 }
-main button:hover { background: #bcffed; }
+main a:hover { background: #bcffed; }
 span { font-size: 1.2em; }
-dialog {
-  color: inherit;
-  background: #071e20;
-  border: 1px solid #ffffff30;
-  border-radius: 18px;
-  width: min(92%, 540px);
-  padding: 22px;
-}
-dialog::backdrop { background: #000a; }
-h2 { margin: 0; letter-spacing: -.04em; }
-form button { width: 40px; justify-content: center; font-size: 24px; font-weight: 400; }
-dialog img { display: block; width: 100%; height: auto; margin: 18px 0; border-radius: 10px; }
-small { display: block; margin-top: 14px; color: #91edcc; }
+.games { width: min(100%, 500px); padding-block: 32px; }
+.games h1 { font-size: 2.25rem; margin: 0 0 24px; }
+.games ul { margin: 0; padding: 0; list-style: none; }
+.games img { display: block; width: 100%; height: auto; border-radius: 14px; }
+.games h2 { margin: 18px 0 0; letter-spacing: -.04em; }
+.games p { color: #91edcc; font-size: .94rem; }
+.games a { margin-top: 20px; }
 @media (max-width: 480px), (max-height: 680px) {
   body { padding: 16px; }
   main { padding: 42px 0 64px; }
@@ -92,5 +84,5 @@ small { display: block; margin-top: 14px; color: #91edcc; }
   main { padding: 20px 0; }
   .avatar { display: none; }
   h1 { margin: 0 0 12px; font-size: 2.25rem; }
-  main button { margin-top: 16px; }
+  main a { margin-top: 16px; }
 }
