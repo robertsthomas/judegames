@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbeecb">
+  <title>Jude Games — VR game development</title>
+  <meta name="description" content="A solo developer’s notes on building Rudents tag for Meta Quest, from hand-powered movement to treehouses that remember where you left the furniture.">
+  <link rel="icon" href="acorn.svg" type="image/svg+xml">
+  <link rel="preload" href="Baloo2-ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <header>
+    <nav class="wrap" aria-label="Main">
+      <a class="brand" href="#top"><img src="acorn.svg" alt="" width="39" height="39">Jude Games</a>
+      <a href="#project">Project</a>
+      <a href="#notes">Dev notes</a>
+      <a href="https://github.com/robertsthomas/judegames">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="name">
+      <div class="wrap">
+        <h1 id="name">Jude <br>Games</h1>
+        <p>I’m a solo developer building VR games for Meta Quest.</p>
+        <a class="button" href="#project">Explore Rudents tag <span aria-hidden="true">↓</span></a>
+      </div>
+      <picture>
+        <source media="(max-width: 700px)" srcset="canopy.webp">
+        <img src="flight.webp" alt="A flying squirrel in aviator goggles leaps from a treetop cabin." width="1200" height="896" fetchpriority="high">
+      </picture>
+    </section>
+    <div class="wrap">
+      <section id="project" aria-labelledby="title">
+        <img src="cabin.webp" alt="In-game view of a treehouse with string lights, bookshelves and a rug between two blue hands." width="1440" height="810">
+        <div>
+          <h2 id="title">Rudents tag</h2>
+          <p>I’m building a VR game of tag in a forest of rope bridges and wooden platforms. You push off with your hands to get around, then head home to a treehouse you can furnish yourself.</p>
+          <p>The game is in development in Unity. There’s no public download yet.</p>
+          <a href="#notes">Read the dev notes <span aria-hidden="true">↓</span></a>
+        </div>
+      </section>
+      <section id="notes" aria-labelledby="notes-title">
+        <h2 id="notes-title">Dev notes</h2>
+        <div class="stories">
+          <article>
+            <img loading="lazy" src="trail.webp" alt="A green handprint marks a push-off point on a wooden walkway high above the forest floor." width="1440" height="810">
+            <h3>Teaching a jump with a handprint</h3>
+            <p>On the first trail, a green handprint shows where to plant a hand. Pull your arm back against the boards and your body moves forward. The next print gives you somewhere to aim.</p>
+            <p>In the movement code, I cap how far a hand can reach. If a gap is too wide, I move the landing platform instead of stretching everyone’s arms.</p>
+          </article>
+          <article>
+            <img loading="lazy" src="reading-nook.webp" alt="A green sofa and a small table with a mug beside a treehouse window." width="1440" height="810">
+            <h3>Keeping the table by the window</h3>
+            <p>A treehouse can sit in a different tree each time you play. Saving a table’s position in the forest would leave it hanging in midair when the house moves.</p>
+            <p>Instead, I save each piece on a grid inside the house. The cloud save belongs to the player, and the game rebuilds the room around its new location.</p>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap">
+      <span>© Jude Games</span>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>
