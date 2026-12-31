@@ -3,38 +3,218 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#030e10">
+  <meta name="theme-color" content="#141518">
   <title>Games — Jude Games</title>
-  <meta name="description" content="Explore VR games by Jude Games, including Rudents tag for Meta Quest.">
+  <meta name="description" content="Explore Rudents tag, an independent Meta Quest VR project by Jude Games built in Unity and C#.">
   <link rel="icon" href="avatar.webp">
   <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
 </head>
 <body>
-  <header>
-    <strong>
-      <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
-        <path d="M8 5h8q4 0 5 5l1 6c.6 4-2.6 5-5 2l-2-2H9l-2 2c-2.4 3-5.6 2-5-2l1-6q1-5 5-5Z"/>
-        <path d="M6 10.5h4M8 8.5v4M15 11.5h.1M17.5 9h.1"/>
-      </svg>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="Jude Games — Home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
+          <path d="M8 5h8q4 0 5 5l1 6c.6 4-2.6 5-5 2l-2-2H9l-2 2c-2.4 3-5.6 2-5-2l1-6q1-5 5-5Z"/>
+          <path d="M6 10.5h4M8 8.5v4M15 11.5h.1M17.5 9h.1"/>
+        </svg>
+      </span>
       Jude Games
-    </strong>
-    <a href="./"><span aria-hidden="true">←</span> Home</a>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="./">Home</a>
+      <a href="games.html" aria-current="page">Games</a>
+      <a href="support/">Support</a>
+      <a class="nav-external" href="https://github.com/robertsthomas/judegames" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
   </header>
-  <main class="games">
-    <h1>Games</h1>
-    <ul>
-      <li>
-        <img src="cabin.webp" width="1440" height="810" alt="Inside a treehouse in Rudents tag.">
+
+  <main class="games-main">
+    <section class="page-intro">
+      <span class="eyebrow"><span class="status-dot status-dot--amber" aria-hidden="true"></span>Active Project</span>
+      <h1>Games</h1>
+      <p class="lead">Independent VR software crafted in Unity and C#, focused on physical movement, expressive worlds, and standalone Meta Quest performance.</p>
+    </section>
+
+    <article class="card game-hero reveal">
+      <div class="featured-media">
+        <img src="assets/rudents-cover.webp" width="1440" height="810" alt="Rudents tag cover art showing two stylized gorillas waving in a glowing treetop market.">
+      </div>
+      <div class="featured-body">
         <h2>Rudents tag</h2>
-        <p>In development for Meta Quest</p>
-      </li>
-    </ul>
-    <a href="https://www.meta.com/experiences/">Browse Meta Quest Store <span aria-hidden="true">↗</span></a>
+        <p>A treetop VR playground built around physical arm locomotion, woodland traversal routes, earnable cosmetics, and a cozy personal treehouse you can furnish and make your own.</p>
+        <dl class="game-meta">
+          <div class="meta-item">
+            <dt>Platform</dt>
+            <dd>Meta Quest (OpenXR)</dd>
+          </div>
+          <div class="meta-item">
+            <dt>Status</dt>
+            <dd>Private Development</dd>
+          </div>
+          <div class="meta-item">
+            <dt>Built With</dt>
+            <dd>Unity 6 · C# · URP</dd>
+          </div>
+          <div class="meta-item">
+            <dt>Frame Target</dt>
+            <dd>72–90 Hz Standalone</dd>
+          </div>
+        </dl>
+        <div class="featured-actions">
+          <a class="btn btn-primary btn-sm" href="https://www.meta.com/experiences/" target="_blank" rel="noopener">Meta Quest Store <span aria-hidden="true">↗</span></a>
+          <a class="btn btn-secondary btn-sm" href="support/">Player Support</a>
+        </div>
+      </div>
+    </article>
+
+    <section class="card gallery-section reveal" data-gallery aria-labelledby="gallery-heading">
+      <div class="gallery-header">
+        <div>
+          <h2 id="gallery-heading">In-Engine Screenshots</h2>
+          <p>Captured directly from Rudents tag in Unity. Click any view or use the arrow keys to explore.</p>
+        </div>
+        <div class="gallery-controls">
+          <button class="icon-btn" type="button" data-gallery-prev aria-label="Previous screenshot">←</button>
+          <span class="gallery-counter" data-gallery-counter aria-live="polite">1 / 5</span>
+          <button class="icon-btn" type="button" data-gallery-next aria-label="Next screenshot">→</button>
+        </div>
+      </div>
+
+      <div class="gallery-stage">
+        <button class="gallery-stage-btn" type="button" data-gallery-open aria-label="Open full-size screenshot">
+          <img data-gallery-img src="assets/shot-treehouse.webp" width="1440" height="810" alt="Inside a wooden treetop treehouse with a decor terminal, wardrobe, rug, and room station.">
+          <span class="gallery-expand-badge" aria-hidden="true">Expand ⤢</span>
+        </button>
+      </div>
+
+      <div class="gallery-caption">
+        <strong data-gallery-title>Your Treehouse</strong>
+        <span data-gallery-caption>Furnish your personal cabin, customize room styles, and step straight onto the canopy deck.</span>
+      </div>
+
+      <div class="gallery-thumbs" role="group" aria-label="Choose a screenshot">
+        <button class="thumb-btn" type="button" data-slide aria-pressed="true"
+          data-src="assets/shot-treehouse.webp"
+          data-alt="Inside a wooden treetop treehouse with a decor terminal, wardrobe, rug, and room station."
+          data-title="Your Treehouse"
+          data-caption="Furnish your personal cabin, customize room styles, and step straight onto the canopy deck.">
+          <img src="assets/shot-treehouse.webp" width="288" height="162" alt="" loading="lazy">
+          <span>Your Treehouse</span>
+        </button>
+
+        <button class="thumb-btn" type="button" data-slide aria-pressed="false"
+          data-src="assets/shot-porch-run.webp"
+          data-alt="First-person view racing along a treetop plank walkway with glowing paw-print trail markers and a finish bell ahead."
+          data-title="Porch Run"
+          data-caption="Follow glowing handprint trails across treetop planks and ring the bell to beat your personal best.">
+          <img src="assets/shot-porch-run.webp" width="288" height="162" alt="" loading="lazy">
+          <span>Porch Run</span>
+        </button>
+
+        <button class="thumb-btn" type="button" data-slide aria-pressed="false"
+          data-src="assets/shot-lookout.webp"
+          data-alt="Wooden suspension bridge leading up to a glowing treetop lookout cabin with a telescope."
+          data-title="The Lookout"
+          data-caption="Climb high into the canopy watchtower overlooking Orchard Hollow and the surrounding forest.">
+          <img src="assets/shot-lookout.webp" width="288" height="162" alt="" loading="lazy">
+          <span>The Lookout</span>
+        </button>
+
+        <button class="thumb-btn" type="button" data-slide aria-pressed="false"
+          data-src="assets/shot-market.webp"
+          data-alt="Treetop stalls labeled Hat Shack, Face Shop, and Blooms and Clips lit by warm string lanterns."
+          data-title="Canopy Market"
+          data-caption="Browse original woodland hats, glasses, and clips unlocked with earnable Orchard Seeds.">
+          <img src="assets/shot-market.webp" width="288" height="162" alt="" loading="lazy">
+          <span>Canopy Market</span>
+        </button>
+
+        <button class="thumb-btn" type="button" data-slide aria-pressed="false"
+          data-src="assets/shot-wardrobe.webp"
+          data-alt="Blue gorilla wearing a backwards cap reflected in an in-game wardrobe mirror next to customization controls."
+          data-title="My Wardrobe"
+          data-caption="Preview hats, accessories, and fur colors live in a planar VR mirror before stepping outside.">
+          <img src="assets/shot-wardrobe.webp" width="288" height="162" alt="" loading="lazy">
+          <span>My Wardrobe</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="card systems-card reveal" id="under-the-hood" data-tabs aria-labelledby="hood-heading">
+      <h2 id="hood-heading">Under the Hood</h2>
+      <div class="tablist" role="tablist" aria-label="Rudents tag design and engineering">
+        <button class="tab-btn" type="button" role="tab" id="tab-locomotion" aria-controls="panel-locomotion" aria-selected="true">Locomotion</button>
+        <button class="tab-btn" type="button" role="tab" id="tab-treehouse" aria-controls="panel-treehouse" aria-selected="false" tabindex="-1">Treehouses</button>
+        <button class="tab-btn" type="button" role="tab" id="tab-cosmetics" aria-controls="panel-cosmetics" aria-selected="false" tabindex="-1">Cosmetics</button>
+        <button class="tab-btn" type="button" role="tab" id="tab-tech" aria-controls="panel-tech" aria-selected="false" tabindex="-1">Tech Stack</button>
+      </div>
+
+      <div class="tab-panel" role="tabpanel" id="panel-locomotion" aria-labelledby="tab-locomotion">
+        <h3>Pure Arm-Driven Movement</h3>
+        <p>Every push, vault, and climb is calculated by a dedicated C# physics core separated from scene scripts so movement stays deterministic across headset refresh rates.</p>
+        <ul>
+          <li>Physical hand-surface contact with continuous collision detection and zero teleporting.</li>
+          <li>Distinct grip and slick surface tuning for wood planks, branches, and canopy routes.</li>
+          <li>Tested for frame-rate parity across 72 Hz and 90 Hz Quest profiles.</li>
+        </ul>
+      </div>
+
+      <div class="tab-panel" role="tabpanel" id="panel-treehouse" aria-labelledby="tab-treehouse" hidden>
+        <h3>Personal Treetop Cabins</h3>
+        <p>Each player starts in an interactive cabin above the grove that doubles as both a hangout space and a live customization studio.</p>
+        <ul>
+          <li>Place, rearrange, and style furniture with persistent cloud saves.</li>
+          <li>Built-in wardrobe mirror and room station right inside the treehouse.</li>
+          <li>Direct deck exit onto timed handprint traversal routes.</li>
+        </ul>
+      </div>
+
+      <div class="tab-panel" role="tabpanel" id="panel-cosmetics" aria-labelledby="tab-cosmetics" hidden>
+        <h3>Original Cosmetics &amp; Live Mirror</h3>
+        <p>Try on low-poly woodland hats, glasses, and clips at the Canopy Market or inside your cabin before locking in a look.</p>
+        <ul>
+          <li>Live Householder planar mirror budgeted for standalone Quest performance.</li>
+          <li>Two-step confirmation flow with earnable in-game Orchard Seeds in private test builds.</li>
+          <li>Strict triangle and draw-call budgets so avatars stay crisp in motion.</li>
+        </ul>
+      </div>
+
+      <div class="tab-panel" role="tabpanel" id="panel-tech" aria-labelledby="tab-tech" hidden>
+        <h3>Unity 6, C# &amp; OpenXR Pipeline</h3>
+        <p>Engineered from the ground up for standalone mobile VR hardware with clean modular C# assemblies and automated EditMode and PlayMode test coverage.</p>
+        <ul>
+          <li>URP Forward renderer with Single-Pass Instanced stereo and custom vertex-lit shaders.</li>
+          <li>Baked lighting, light probes, and custom Blender low-poly environment kits.</li>
+          <li>Unity Gaming Services Cloud Code and Cloud Save architecture with player account deletion support.</li>
+        </ul>
+      </div>
+    </section>
   </main>
-  <footer>
-    <nav aria-label="Player help">
+
+  <dialog class="lightbox" id="lightbox" aria-label="Full-size screenshot viewer">
+    <div class="lightbox-bar">
+      <strong data-lightbox-title>Your Treehouse</strong>
+      <div class="gallery-controls">
+        <button class="icon-btn" type="button" data-lightbox-prev aria-label="Previous screenshot">←</button>
+        <button class="icon-btn" type="button" data-lightbox-next aria-label="Next screenshot">→</button>
+        <button class="icon-btn" type="button" data-lightbox-close aria-label="Close viewer">✕</button>
+      </div>
+    </div>
+    <img class="lightbox-img" data-lightbox-img src="assets/shot-treehouse.webp" width="1440" height="810" alt="">
+    <div class="lightbox-foot">
+      <p data-lightbox-caption></p>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <span>© Jude Games · Thomas Roberts</span>
+    <nav aria-label="Footer">
+      <a href="./">Home</a>
+      <a href="games.html" aria-current="page">Games</a>
       <a href="support/">Support</a>
       <a href="delete-account/">Delete account</a>
+      <a href="https://github.com/robertsthomas/judegames" target="_blank" rel="noopener">GitHub</a>
     </nav>
   </footer>
 </body>

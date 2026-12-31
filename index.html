@@ -3,28 +3,51 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#030e10">
-  <title>Jude Games — VR games for Meta Quest</title>
-  <meta name="description" content="Jude Games — a solo developer building VR games for Meta Quest.">
+  <meta name="theme-color" content="#141518">
+  <title>Jude Games — Independent VR Development</title>
+  <meta name="description" content="Independent VR games for Meta Quest by Thomas Roberts.">
   <link rel="icon" href="avatar.webp">
   <link rel="stylesheet" href="style.css">
+  <script src="mascot.js" defer></script>
 </head>
-<body>
-  <header>
-    <strong>
-      <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
-        <path d="M8 5h8q4 0 5 5l1 6c.6 4-2.6 5-5 2l-2-2H9l-2 2c-2.4 3-5.6 2-5-2l1-6q1-5 5-5Z"/>
-        <path d="M6 10.5h4M8 8.5v4M15 11.5h.1M17.5 9h.1"/>
-      </svg>
+<body class="home">
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="Jude Games — Home" aria-current="page">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
+          <path d="M8 5h8q4 0 5 5l1 6c.6 4-2.6 5-5 2l-2-2H9l-2 2c-2.4 3-5.6 2-5-2l1-6q1-5 5-5Z"/>
+          <path d="M6 10.5h4M8 8.5v4M15 11.5h.1M17.5 9h.1"/>
+        </svg>
+      </span>
       Jude Games
-    </strong>
-    <a href="https://github.com/robertsthomas/judegames">GitHub <span aria-hidden="true">↗</span></a>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="games.html">Games</a>
+      <a href="support/">Support</a>
+      <a class="nav-external" href="https://github.com/robertsthomas/judegames" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
   </header>
-  <main>
-    <img class="avatar" src="avatar.webp" width="104" height="104" alt="">
-    <h1>I build VR games<br>for Meta Quest.</h1>
-    <p>I’m a solo developer.</p>
-    <a href="games.html">View Games <span aria-hidden="true">→</span></a>
+
+  <main class="home-main">
+    <div class="avatar">
+      <img src="assets/mascot-base.webp" width="112" height="112" alt="Squirrel wearing a VR headset">
+      <svg class="visor" viewBox="0 0 320 320" aria-hidden="true">
+        <defs>
+          <linearGradient id="lens" x2="1" y2=".45">
+            <stop stop-color="#edfffb"/>
+            <stop offset=".32" stop-color="white"/>
+            <stop offset=".45" stop-color="#e0f8f6"/>
+            <stop offset=".46" stop-color="white"/>
+            <stop offset="1" stop-color="#f7fffe"/>
+          </linearGradient>
+        </defs>
+        <path fill="url(#lens)" stroke="#0b2b30" stroke-width="4"
+          d="M94 108H154Q187 108 187 144Q187 179 158 180C141 180 132 166 117 166S100 180 84 178Q60 176 60 144Q60 108 94 108Z"/>
+      </svg>
+    </div>
+    <h1>Jude Games</h1>
+    <p>Independent VR games for Meta Quest.</p>
+    <a class="btn btn-primary" href="games.html">View Games <span aria-hidden="true">→</span></a>
   </main>
 </body>
 </html>
